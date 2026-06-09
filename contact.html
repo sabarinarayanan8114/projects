@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tingo</title>
+    <link rel="icon" href="istock-removebg-preview.png">
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <!--My Css-->
+    <link rel="stylesheet" href="style.css">
+    <!--Font-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>Tingo</h1>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Menu</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+            <p class="navbar-link"><a href="login.html">Login</a></p>
+        </div>
+
+<div class="navbar-menu-toggle">
+    <i class="fa-solid fa-bars-staggered" onclick="openNavbar()"></i>
+</div>
+    </nav>
+    <!--side Navbar-->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Menu</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+            <p class="side-navbar-link"><a href="login.html">Login</a></p>>
+        </div>
+    </div>
+
+
+
+    <style>
+       
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color:lightblue;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        label, input, textarea, select {
+            display: block;
+            margin-bottom: 15px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+<div>
+    <h1 style="padding: 14px;">Contact Us :</h1>
+    
+    <form id="contactForm" action="/submit_contact_form" method="post" onsubmit="return validateForm()">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="ex: Prajesh" required>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" placeholder="ex: prajesh@gmail.com" required>
+
+        <label for="phone">Your Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject" placeholder="ex: My order regarding"required>
+
+        <label for="inquiry">Type of Inquiry:</label>
+        <select id="inquiry" name="inquiry">
+            <option value="general">General Inquiry</option>
+            <option value="order">Order-related</option>
+            <option value="returns">Returns/Exchanges</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Any issues / Review / about our service " rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<style>
+    
+
+    h3 {
+        color: #1a1a1a;
+        background-color:lightblue;
+        padding: 5px;
+        margin-top: 10px;
+        border-radius: 5px;
+        box-shadow: 10px 10px 3px lightgray;
+    }
+
+    p {
+        color: #555;
+        margin-top: 10px;
+    }
+
+    h4 {
+        color: #1a1a1a;
+    }
+
+    ul {
+        margin-left: 20px;
+    }
+</style>
+<h3 style="padding-top:5px;">Terms and Conditions</h2>
+
+<p>Please read these terms and conditions carefully before using our website.</p>
+
+<h4>1. Acceptance of Terms</h4>
+<p>By accessing or using our website, you agree to be bound by these terms and conditions. If you do not agree with any part of these terms, you may not use the website.</p>
+
+<h4>2. Use of the Website</h4>
+<p>You may use the website for lawful purposes and in accordance with these terms and conditions. You are prohibited from violating or attempting to violate the security of the website, including but not limited to:</p>
+<ul>
+    <li>1.Unauthorized access to any part of the website</li>
+    <li>2.Interference with the proper working of the website</li>
+    <li>3.Engaging in any activity that disrupts or interferes with the website's performance</li>
+</ul>
+
+<h4>3. Intellectual Property</h4>
+<p>All content on this website, including text, graphics, logos, images, and software, is the property of [Your Company Name] and is protected by copyright and other intellectual property laws.</p>
+
+<h4>4. Privacy Policy</h4>
+<p>Our privacy policy, which outlines how we collect, use, and protect your personal information, is an integral part of these terms and conditions. By using the website, you consent to the terms of our privacy policy.</p>
+
+<h4>5. Changes to Terms and Conditions</h4>
+<p>We reserve the right to update or modify these terms and conditions at any time without prior notice. It is your responsibility to review these terms periodically for changes. Continued use of the website after any modifications signifies your acceptance of the updated terms.</p>
+
+<h4>6. Contact Information</h4>
+<p>If you have any questions about these terms and conditions, please contact us at [Your Contact Email Address].</p>
+
+    
+    
+<style>
+footer {
+    background-color:rgb(0, 0, 29);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    padding-bottom: 2px;
+    margin-top: 15px;
+}
+
+h2 {
+    color: #f8f8f8; /* Mild color for heading */
+}
+
+p {
+    color: #ccc; /* Mild color for text */
+}
+
+.about-us-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    display: none;
+}
+
+.toggleAboutUs {
+    cursor: pointer;
+    color: #fff;
+    text-decoration: underline;
+}
+</style>
+
+<footer>
+    <div>
+        <h2>About Us</h2>
+        <div class="about-us-content">
+            <p>Welcome to Tingo, your premier online destination for the latest fashion trends. We offer a wide range of high-quality clothing, accessories, and more to keep you looking stylish every day.</p>
+            <p>For more information, please feel free to <a href="istock-removebg-preview.png" id="toggleAboutUs">read more</a></p>
+        </div>
+    </div>
+    <div>
+        <h2>Contact Information</h2>
+        <p>Email: tingoclothing@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: 123 Fashion Street, Townhall,TamilNadu, 641004</p>
+        <h3>Customer Care no: 123-456-789-0</h3>
+    </div>
+</footer>
+
+
+
+
+</div>
+
+    <div class="footer">
+        <div class="footer-container">
+            <h2 class="headingtext">Tingo</h2>
+            <p>Thank you for choosing TINGO for your fashion needs. We are delighted to have you as a valued customer. Your support not only contributes to the success of our business but also inspires us to continuously enhance your shopping experience.</p>
+            <div class="footer-icon">
+                <i class="fa-brands fa-facebook" style="color: blue;"></i>
+                <i class="fa-brands fa-instagram" style="color:deeppink;"></i>
+                <i class="fa-brands fa-youtube" style="color:red;"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-linkedin" style="color: blue;"></i>
+                <i class="fa-brands fa-whatsapp" style="color:limegreen;"></i>
+            </div>
+        </div>
+        <i class="fa-solid fa-envelope" style="padding: 10px;"></i>
+<h4 style="display: inline-block; margin-left:2px;">: tingoclothing@gmail.com</h4>
+
+    </div>
+    <!-- JavaScript -->
+    <script src="collection.js"></script>
+</body>
+
+</html>

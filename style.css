@@ -1,0 +1,270 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Lora", serif;
+    background-color: antiquewhite;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    box-shadow: 10px 10px 5px lightblue;
+}
+
+.navbar-links {
+    display: flex;
+    column-gap: 22px;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: crimson;
+}
+
+.navbar-links a:hover {
+    text-decoration: underline;
+    color: crimson;
+}
+
+.navbar-menu-toggle {
+    display: none;
+}
+
+.side-navbar {
+    background-color: darkslategray;
+    width: 40%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left:-60%;
+    padding: 30px;
+    color: yellow;
+    transition: 1.5s;
+
+}
+
+.side-navbar-link {
+    margin-bottom: 30px;
+}
+
+.side-links a {
+    text-decoration: none;
+    color: yellow;
+}
+
+.side-links a:hover {
+    text-decoration: underline;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding:50px;
+}
+
+.header-button{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: cornflowerblue;
+    cursor: pointer;
+}
+.service{
+    padding: 25px;
+}
+.service-container-1{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service-container-2{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service-container-2 div{
+    background-color: lightcyan;
+    border-radius: 8px;
+    padding:24px;
+}
+.new-arrival{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.new-arrival-container{
+    position: relative;
+    flex-basis: 20%;
+}
+.new-arrival button{
+    padding-left: 8%;
+    padding-right: 8%;
+    padding-top:4%;
+    padding-bottom: 4%;
+    margin-top: 10px;
+    color:crimson;
+    position: absolute;
+    top:67%;
+    left:37%;
+    border-radius: 12px;
+    border:none;
+}
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 22px;
+}
+.news input{
+    padding: 12px;
+    width:75vw;
+    bottom: 10px;
+    border: solid black 2.2px;
+}
+.news button{
+    margin-top: 9px;
+    color: white;
+    background-color: red;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+   
+.body {
+    font-size: 10px;
+    height: 100px;
+    color:black;
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.star-rating {
+    white-space: nowrap;
+    margin-top: auto;
+}
+
+.star-rating [type="radio"] {
+    appearance: none;
+}
+
+.star-rating i {
+    font-size: 1.2em;
+    transition: 0.3s;
+}
+
+.star-rating label:is(:hover, :has(~ :hover)) i {
+    transform: scale(1.35);
+    color: #fffdba;
+    animation: jump 0.5s calc(0.3s + (var(--i) - 1) * 0.15s) alternate infinite;
+}
+
+.star-rating label:has(~ :checked) i {
+    color: #faec1b;
+    text-shadow: 0 0 2px #ffffff, 0 0 10px #ffee58;
+}
+
+.footer{
+    margin-top: 1px;
+    margin-bottom: 0;
+    padding: 40px;
+    background-color:rgb(0, 0, 29);
+    color: white;
+
+}
+.footer-icon {
+    display: flex;
+    justify-content:space-evenly;
+    margin-left: 0;
+}
+
+.footer-icon i {
+    display: inline-block; /* or display: inline-flex; */
+    justify-content: space-evenly;
+    gap: 5%;
+    margin-left: 0;
+    margin-right: 2px; /* Adjust the margin as needed for the desired gap */
+}
+
+.footer-icon i {
+    transition: transform 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.footer-icon i:hover {
+    transform: scale(1.2);
+}
+
+.product-section{
+    margin-top: 20px;
+}
+.product-search{
+    width: 80%;
+    border: solid black 1.5px;
+    border-radius: 20px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    margin: auto;
+}
+.product-search input{
+    border:none;
+    background-color: transparent;
+    width: 100%;
+}
+.product-search input:focus{
+
+    outline:none;
+}
+.products{
+    padding:20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.product-box{
+    text-align: center;
+    flex-basis: 20%;
+}
+.product-box img{
+    border-radius: 10px;
+}
+@keyframes jump {
+    0%, 50% {
+        transform: translateY(0) scale(1.35);
+    }
+    100% {
+        transform: translateY(-15%) scale(1.35);
+    }
+}
+
+    
+/* media query */
+@media screen and (max-width: 600px) {
+    .navbar-menu-toggle {
+        display: block;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+    .header-image{
+        display: none;
+
+}
+    .service-container-1{
+        display:none;
+    }
+    .service-container-2{
+        flex-direction: column;
+    }
+}
